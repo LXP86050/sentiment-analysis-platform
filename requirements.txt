@@ -1,0 +1,8 @@
+Django==4.2.16
+djangorestframework==3.15.2
+scikit-learn==1.4.2
+nltk==3.8.1
+joblib==1.4.2
+numpy==1.26.4
+# Optional: PostgreSQL driver (SQLite is used by default)
+psycopg2-binary==2.9.9
